@@ -1,10 +1,1 @@
-{
-  "schema": 1,
-  "revision": "mira-1.1.41",
-  "enabled": true,
-  "fr": "MIRA • NOUVEAUTÉS 1.1.41 • Tablette visible en jeu : clic droit pour reprendre son contrôle. Ton raccourci affiche ou masque la tablette. Bonne route !",
-  "en": "MIRA • NEW IN 1.1.41 • Tablet visible in game: right-click to control it again. Your shortcut shows or hides the tablet. Enjoy the drive!",
-  "color": "cyan",
-  "starts": "",
-  "ends": ""
-}
+{"schema":1,"revision":"a169f29a430b494fbea2f1a723344993","fr":"","en":"","color":"cyan","starts":"","ends":"","enabled":false}
