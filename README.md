@@ -2,6 +2,14 @@
 
 [Official website / Site officiel](https://mira-copilot.com/) · [Download / Télécharger](https://mira-copilot.com/en/download) · [YouTube](https://www.youtube.com/@Mira-Coplito-ETS2)
 
+### Windows information
+
+Mira is independently developed by TDukke Studio. We are currently working on digital code signing. In the meantime, Windows may display an “Unknown publisher” warning because the publisher’s identity has not yet been verified. Thank you for your trust and support!
+
+### Information Windows
+
+Mira est un logiciel indépendant développé par TDukke Studio. Sa signature numérique est en cours de préparation. En attendant, Windows peut afficher un avertissement « Éditeur inconnu », car l’identité de l’éditeur n’est pas encore certifiée. Merci pour votre confiance et votre soutien !
+
 ## English
 
 Mira is an animated 3D voice copilot for Euro Truck Simulator 2. Ask about your delivery or check your fuel level while you drive. Developed by TDukke Studio, Mira runs alongside ETS2 as a standalone Windows app. ETS2 is required and sold separately.
